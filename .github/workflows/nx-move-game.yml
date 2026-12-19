@@ -32,7 +32,12 @@ jobs:
           curl -fsSL --retry 5 --retry-delay 3 --connect-timeout 20 --max-time 600 -o Build/drdoe.asm.memory.unityweb "$base/Build/drdoe.asm.memory.unityweb"
           curl -fsSL --retry 5 --retry-delay 3 --connect-timeout 20 --max-time 600 -o Build/drdoe.asm.framework.unityweb "$base/Build/drdoe.asm.framework.unityweb"
           sha256sum -c <<'SUMS'
-          b4a8d0d4c9e6e1d5b0f1b4d4c6e2f2e2a5a5f0c6b7d8e9f0a1b2c3d4e5f6a7b8  Build/UnityLoader.js
+          825aa498ddb18ce715fd7c404f95a2b09d1fc7a4d6809dad6f763354a3971a0c  Build/UnityLoader.js
+          61a0d7ede9dad14844de9eaa59ec67f91ec075afa4750be5da3abd013443919a  Build/drdoe.json
+          bec7097446cf0c52f513453701e9f76cfbe6d45aa037e3b06d379dfff8abe843  Build/drdoe.data.unityweb
+          fbc0e82c4b31e07f6f8d966220c5e350796c579b6f361a26263afcf1dfb1e1f8  Build/drdoe.asm.code.unityweb
+          2593e13f85bbed4e44858758a353c09dccf449ed6d16c998347900c84530d716  Build/drdoe.asm.memory.unityweb
+          409a322f81fae900ff727a0aaa93c8c5058d0c6c5fe3502fa0604d479f504633  Build/drdoe.asm.framework.unityweb
           SUMS
 
       - name: Commit the game files and remove the helper files
